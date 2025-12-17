@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='512' height='512'>
+  <rect width='100%' height='100%' fill='#FFEE93'/>
+  <circle cx='100' cy='80' r='45' fill='#FFD54A' stroke='#ffb300' stroke-width='6'/>
+  <g stroke='#ffb300' stroke-width='6'>
+    <line x1='100' y1='3' x2='100' y2='35'/>
+    <line x1='100' y1='165' x2='100' y2='197'/>
+    <line x1='3' y1='100' x2='35' y2='100'/>
+    <line x1='165' y1='100' x2='197' y2='100'/>
+    <line x1='30' y1='30' x2='55' y2='55'/>
+    <line x1='145' y1='145' x2='170' y2='170'/>
+    <line x1='145' y1='55' x2='170' y2='30'/>
+    <line x1='30' y1='170' x2='55' y2='145'/>
+  </g>
+  <g>
+    <ellipse cx='85' cy='70' rx='6' ry='6' fill='#fff' opacity='0.6'/>
+    <ellipse cx='115' cy='70' rx='6' ry='6' fill='#fff' opacity='0.6'/>
+    <path d='M85 95 Q100 110 115 95' fill='none' stroke='#6d4c41' stroke-width='4' stroke-linecap='round'/>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='512' height='512'>
+  <rect width='100%' height='100%' fill='#d7f3ff' />
+  <polygon points='100,22 119,78 178,78 131,116 150,172 100,140 50,172 69,116 22,78 81,78' fill='#f4f142' stroke='#f3b61a' stroke-width='4' />
+  <circle cx='140' cy='40' r='10' fill='#fff' opacity='0.6' />
+</svg>

@@ -1,0 +1,7 @@
+html, body { height: 100%; margin: 0; font-family: Arial, sans-serif; }
+#container { width: 100%; height: 85vh; display: block; }
+#ui { padding: 10px; background-color: #fff; text-align: center; }
+button { padding: 8px 12px; font-size: 14px; }
+
+/* Keep the UI minimal and clear for a 5-year-old */
+#ui p { font-size: 14px; color: #333; margin: 8px 0 0; }
